@@ -1,0 +1,4 @@
+order_number,customer,items,subtotal,tax,total,prep_time
+1,Sam,Tacos; Drink,10.00,0.70,10.70,12
+2,Alex,Burger; Fries; Drink,14.74,1.03,15.77,19
+3,Sam,Tacos; Drink,10.00,0.70,10.70,12
