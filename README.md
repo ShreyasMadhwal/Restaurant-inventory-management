@@ -1,8 +1,7 @@
 # Restaurant Ordering and Inventory Management System
 
 ## Overview
-A Python-based restaurant management system that automates customer ordering, inventory tracking, cost calculations, and sales analytics.
-
+The program simulates a restaurant system that allows users to place orders, check inventory availability, update stock, and calculate total cost. It demonstrates Python concepts such as functions, loops, conditionals, dictionaries, file handling, and error handling. It also creates a sales graph to analyse performance.
 ## Features
 - Interactive command-line ordering system
 - Automated ingredient availability checks
@@ -10,7 +9,7 @@ A Python-based restaurant management system that automates customer ordering, in
 - Order cost and tax calculations
 - Estimated preparation times
 - CSV-based data storage
-- Sales reporting and visualization
+- Sales reporting and visualisation
 - Error handling and input validation
 
 ## Technologies Used
