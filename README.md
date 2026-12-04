@@ -56,5 +56,4 @@ python main.py
 - Revenue analytics dashboard
 - Machine learning-based demand forecasting
 
-## Academic Background
-Developed as a CS 177 final project at Purdue University.
+
