@@ -1,0 +1,6 @@
+name,price,prep_time,ingredients
+Burger,8.99,12,bun:1;patty:1;cheese:1;lettuce:1
+Tacos,7.50,10,tortilla:2;chicken:1;lettuce:1;salsa:1
+Caesar Salad,6.75,7,lettuce:2;cheese:1;croutons:1
+Fries,3.25,5,potato:2;salt:1
+Drink,2.50,2,lemon:1;sugar:1;cup:1
