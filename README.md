@@ -45,6 +45,27 @@ python main.py
 | sales_report.png | Sales visualization |
 | requirements.txt | Project dependencies |
 
+## Program Demonstration
+
+### Customer Ordering Interface
+
+The interactive command-line interface allows customers to browse the restaurant menu, select multiple items, and calculate their total order cost, including tax.
+
+![Ordering Interface](order_demo.png)
+
+### Sales Transaction Records
+
+Completed orders are recorded in a CSV file containing customer details, purchased items, subtotal, tax, total cost, and estimated preparation time.
+
+![Sales Transaction Records](sales_log_demo.png)
+
+### Inventory Validation
+
+The system checks ingredient availability before accepting an order. In this example, a Burger order is rejected because buns are out of stock, demonstrating automated inventory validation.
+
+![Inventory Validation](inventory_demo.png)
+
+
 ## Sample Sales Report
 
 ![Sales Report](sales_report.png)
